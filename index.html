@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nursing CE Courses - Coming Soon</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter for a clean, professional look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        medical: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6', // Teal-500
+                            600: '#0d9488', // Teal-600
+                            700: '#0f766e', // Teal-700
+                            900: '#134e4a', // Teal-900
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Subtle pulse animation for the heart icon */
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        .heart-beat {
+            animation: heartbeat 1.5s infinite ease-in-out;
+        }
+        
+        /* Pattern background */
+        .bg-pattern {
+            background-color: #f8fafc;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230d9488' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-pattern text-slate-700 h-screen flex flex-col">
+
+    <!-- Navigation / Logo Area -->
+    <nav class="w-full py-6 px-6 md:px-12 flex justify-between items-center bg-white/80 backdrop-blur-sm border-b border-slate-200 sticky top-0 z-50">
+        <div class="flex items-center gap-2">
+            <div class="w-10 h-10 bg-medical-600 rounded-lg flex items-center justify-center text-white shadow-lg shadow-medical-500/30">
+                <i class="fa-solid fa-user-nurse text-xl"></i>
+            </div>
+            <span class="font-bold text-xl tracking-tight text-slate-800">Nursing<span class="text-medical-600">CE</span>Courses</span>
+        </div>
+        <div class="hidden sm:flex gap-4">
+            <a href="#" class="text-slate-500 hover:text-medical-600 transition-colors"><i class="fa-brands fa-facebook fa-lg"></i></a>
+            <a href="#" class="text-slate-500 hover:text-medical-600 transition-colors"><i class="fa-brands fa-twitter fa-lg"></i></a>
+            <a href="#" class="text-slate-500 hover:text-medical-600 transition-colors"><i class="fa-brands fa-linkedin fa-lg"></i></a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow flex items-center justify-center p-6 relative overflow-hidden">
+        
+        <!-- Background Decorative Blobs -->
+        <div class="absolute top-20 -left-20 w-72 h-72 bg-medical-200 rounded-full mix-blend-multiply filter blur-xl opacity-50 animate-blob"></div>
+        <div class="absolute top-20 -right-20 w-72 h-72 bg-blue-200 rounded-full mix-blend-multiply filter blur-xl opacity-50 animate-blob animation-delay-2000"></div>
+
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                
+                <!-- Left Column: Text & Form -->
+                <div class="w-full lg:w-1/2 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-medical-50 text-medical-700 text-sm font-medium border border-medical-100 mb-2">
+                        <span class="w-2 h-2 rounded-full bg-medical-500 animate-pulse"></span>
+                        Site Under Construction
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 leading-tight">
+                        The Future of <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-medical-600 to-blue-600">Nursing Education</span>
+                    </h1>
+                    
+                    <p class="text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        We are building a comprehensive platform for accredited nursing continuing education. Complete your CEUs with ease, flexibility, and confidence.
+                    </p>
+
+                    <!-- Feature List (Mobile: Stacked, Desktop: Grid) -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 text-left">
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1 w-8 h-8 rounded-full bg-blue-50 flex items-center justify-center text-blue-600 shrink-0">
+                                <i class="fa-solid fa-certificate text-sm"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-slate-800">Accredited Courses</h3>
+                                <p class="text-sm text-slate-500">ANCC accredited content tailored for your specialty.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1 w-8 h-8 rounded-full bg-medical-50 flex items-center justify-center text-medical-600 shrink-0">
+                                <i class="fa-solid fa-laptop-medical text-sm"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-slate-800">100% Online</h3>
+                                <p class="text-sm text-slate-500">Mobile-friendly modules you can take anywhere.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right Column: Image -->
+                <div class="w-full lg:w-1/2 flex justify-center relative">
+                    <!-- Decorative elements behind image -->
+                    <div class="absolute -top-10 -right-10 w-24 h-24 bg-yellow-100 rounded-full opacity-50 z-0"></div>
+                    <div class="absolute -bottom-5 -left-5 w-32 h-32 bg-medical-100 rounded-full opacity-50 z-0"></div>
+                    
+                    <!-- Main Image Card -->
+                    <div class="relative z-10 bg-white p-3 rounded-2xl shadow-2xl shadow-slate-200/50 transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                        <img 
+                            src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                            alt="Nurse working on tablet" 
+                            class="rounded-xl object-cover h-80 w-full sm:h-[500px] sm:w-[400px]"
+                        >
+                        <!-- Floating Badge -->
+                        <div class="absolute bottom-8 -left-6 bg-white p-4 rounded-lg shadow-xl border-l-4 border-medical-500 flex items-center gap-3 animate-bounce" style="animation-duration: 3s;">
+                            <div class="bg-red-50 text-red-500 p-2 rounded-full">
+                                <i class="fa-solid fa-heart-pulse heart-beat"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-500 font-bold uppercase">Launch Status</p>
+                                <p class="text-sm font-bold text-slate-800">Building Modules...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-8">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-slate-500 text-sm">
+                &copy; 2024 NursingCECourses.com. All rights reserved.
+            </p>
+            <div class="flex gap-6 text-sm font-medium text-slate-500">
+                <span class="cursor-pointer hover:text-medical-600 transition-colors">Contact Support</span>
+                <span class="cursor-pointer hover:text-medical-600 transition-colors">Privacy Policy</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
